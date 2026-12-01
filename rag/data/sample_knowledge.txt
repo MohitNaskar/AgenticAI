@@ -1,0 +1,48 @@
+# Artificial Intelligence Overview
+
+## What is Artificial Intelligence?
+Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think, learn, and solve problems. AI systems can perform tasks that typically require human intelligence, such as visual perception, speech recognition, decision-making, and language translation.
+
+## Machine Learning
+Machine Learning (ML) is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed. ML algorithms build mathematical models based on sample data, known as training data, to make predictions or decisions. Common types include supervised learning, unsupervised learning, and reinforcement learning.
+
+## Deep Learning
+Deep Learning is a subset of machine learning that uses neural networks with many layers (hence "deep") to model complex patterns in data. It has revolutionized fields like image recognition, natural language processing, and speech synthesis. Popular deep learning frameworks include TensorFlow, PyTorch, and Keras.
+
+## Natural Language Processing (NLP)
+Natural Language Processing is a branch of AI focused on enabling computers to understand, interpret, and generate human language. NLP powers technologies like chatbots, translation services, sentiment analysis, and large language models (LLMs). Key tasks include tokenization, named entity recognition, and text classification.
+
+## Large Language Models (LLMs)
+Large Language Models are AI models trained on vast amounts of text data to understand and generate human-like text. Examples include GPT-4, Claude, and Llama. LLMs use transformer architectures and can perform tasks like summarization, question answering, and code generation without task-specific fine-tuning.
+
+## Retrieval-Augmented Generation (RAG)
+Retrieval-Augmented Generation is a technique that enhances LLM responses by retrieving relevant documents from an external knowledge base before generating an answer. RAG addresses the problem of LLM hallucinations and knowledge cutoff dates by grounding responses in up-to-date, verifiable sources. The typical RAG pipeline involves:
+1. Ingesting documents and splitting them into chunks
+2. Embedding chunks into vector representations
+3. Storing embeddings in a vector database
+4. At query time, retrieving the most relevant chunks
+5. Passing retrieved context along with the query to the LLM
+
+## Vector Databases
+Vector databases store high-dimensional vector embeddings and enable fast similarity search. They are a core component of RAG systems. Popular vector databases include Pinecone, Weaviate, Chroma, FAISS, and Qdrant. Similarity search is typically performed using cosine similarity or dot product metrics.
+
+## Embeddings
+Embeddings are dense numerical vector representations of text, images, or other data. They capture semantic meaning so that similar concepts have similar vector representations. Text embedding models like OpenAI's text-embedding-ada-002 or sentence-transformers convert text into these vectors, enabling semantic search and clustering.
+
+## LangChain
+LangChain is a popular open-source framework for building applications powered by LLMs. It provides abstractions for chains, agents, memory, and tools, making it easier to compose LLM-based workflows. LangChain integrates with many vector stores, embedding providers, and LLM APIs.
+
+## LangGraph
+LangGraph is a library built on top of LangChain for constructing stateful, multi-actor applications as graphs. It is particularly well-suited for building agents with complex control flows, cycles, and human-in-the-loop interactions. LangGraph represents workflows as directed graphs where nodes are functions or agents and edges define the flow of data.
+
+## Agents
+AI agents are autonomous systems that use LLMs to reason, plan, and take actions to achieve goals. Agents can use tools (like web search, calculators, or code interpreters), maintain memory, and interact with external APIs. The ReAct (Reasoning + Acting) pattern is commonly used, where the agent alternates between reasoning steps and tool calls.
+
+## Prompt Engineering
+Prompt engineering is the practice of designing and optimizing input prompts to get the best outputs from LLMs. Techniques include few-shot prompting (providing examples), chain-of-thought prompting (asking the model to reason step by step), and system prompts that set context and behavioral guidelines.
+
+## Model Context Protocol (MCP)
+The Model Context Protocol (MCP) is an open protocol developed by Anthropic that standardizes how AI assistants connect to external data sources and tools. MCP enables LLMs to access files, databases, APIs, and development environments through a consistent interface, promoting interoperability across different AI systems.
+
+## Evaluation and Testing
+Evaluating RAG systems involves measuring retrieval quality (recall, precision, MRR) and generation quality (faithfulness, answer relevance, context precision). Common evaluation frameworks include RAGAS, TruLens, and DeepEval. It is important to test with diverse queries covering edge cases, multi-hop reasoning, and out-of-scope questions.

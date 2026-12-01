@@ -4,7 +4,12 @@
       "WebFetch(domain:raw.githubusercontent.com)",
       "Skill(claude-api)",
       "Skill(claude-api:*)",
-      "WebFetch(domain:py.sdk.modelcontextprotocol.io)"
+      "WebFetch(domain:py.sdk.modelcontextprotocol.io)",
+      "Bash(mkdir -p /Users/I578070/Desktop/AGENTICAI/rag/data/pdf)",
+      "Bash(.venv/bin/pip show *)"
+    ],
+    "additionalDirectories": [
+      "/Users/I578070/Desktop/AGENTICAI/rag/data"
     ]
   }
 }

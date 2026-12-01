@@ -1,9 +1,40 @@
+# ── Core ────────────────────────────────────────────────────
 langchain
-langchain_community
-langchain-openai
+langchain-community
 langchain-google-genai
+langchain-text-splitters
 langgraph
-langchain-groq
 python-dotenv
+
+# ── Tools / search ──────────────────────────────────────────
 langchain-tavily
-langchain-google-genai
+langchain-groq
+
+# ── RAG: document loaders ───────────────────────────────────
+pymupdf                  # PDF parsing (fitz)
+pypdf                    # required by PyPDFLoader
+unstructured[local-inference]  # Word, HTML, Markdown, etc.
+python-docx              # .docx files
+beautifulsoup4           # HTML scraping
+
+# ── RAG: vector stores ──────────────────────────────────────
+faiss-cpu                # local FAISS index
+chromadb                 # persistent Chroma vector store
+langchain-chroma         # LangChain ↔ Chroma integration
+pinecone-client          # Pinecone (cloud, optional)
+langchain-pinecone       # LangChain ↔ Pinecone integration
+
+# ── RAG: embeddings ─────────────────────────────────────────
+langchain-huggingface    # HuggingFace embedding models
+sentence-transformers    # local sentence embedding models
+transformers             # required by sentence-transformers
+torch                    # required by transformers
+numpy                    # numerical arrays for embeddings
+scikit-learn             # cosine_similarity and other ML utilities
+
+# ── RAG: multimodal ─────────────────────────────────────────
+Pillow                   # image handling
+torchvision              # CLIP vision encoder
+
+# ── MCP ─────────────────────────────────────────────────────
+mcp
