@@ -38,3 +38,27 @@ torchvision              # CLIP vision encoder
 
 # ── MCP ─────────────────────────────────────────────────────
 mcp
+
+# ── Deep Agents: frameworks ──────────────────────────────────
+deepagents               # planning agents with subagents + file system (LangGraph-based)
+crewai                   # multi-agent orchestration (roles, tasks, crews)
+autogen-agentchat        # Microsoft AutoGen multi-agent conversations
+smolagents               # HuggingFace lightweight agent framework
+agentops                 # agent monitoring and observability
+
+# ── Deep Agents: tools & search ─────────────────────────────
+duckduckgo-search        # free web search tool for agents
+wikipedia                # Wikipedia lookup tool
+arxiv                    # arXiv paper search tool
+tavily-python            # Tavily search API (direct, not just LangChain wrapper)
+google-search-results    # SerpAPI Google search
+
+# ── Deep Agents: browser & scraping ─────────────────────────
+playwright               # headless browser for web agents
+selenium                 # browser automation alternative
+requests                 # HTTP requests
+httpx                    # async HTTP client
+
+# ── Deep Agents: memory & storage ───────────────────────────
+mem0ai                   # long-term agent memory
+redis                    # fast in-memory store for agent state
