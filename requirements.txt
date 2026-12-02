@@ -36,6 +36,9 @@ scikit-learn             # cosine_similarity and other ML utilities
 Pillow                   # image handling
 torchvision              # CLIP vision encoder
 
+# ── Evaluation ──────────────────────────────────────────────
+ragas                    # RAG evaluation (faithfulness, relevancy, context precision)
+
 # ── MCP ─────────────────────────────────────────────────────
 mcp
 
